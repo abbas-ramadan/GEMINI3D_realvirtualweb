@@ -1,0 +1,12 @@
+{
+  "pluginConfig": {
+    "aas-link": {
+      "pdfLinks": {
+        "GEMINI3D/ROBOT_ABB": "pdf/gemini/ROBOT_ABB_IRB_4600.pdf",
+        "GEMINI3D/SALLE_CELLULE": "pdf/gemini/CELLULEcapteur_temperature_humidite.pdf",
+        "GEMINI3D/ROBOT_ABB/BASE_ROBOT/LINK0/LINK1/LINK2/LINK3/LINK4/LINK5/LINK6/TETE_EXTRUSION": "pdf/gemini/TETE_EXTRUSION_PL2402-plaquette-vision-5D-FR.pdf",
+        "GEMINI3D/ROBOT_ABB/BASE_ROBOT/LINK0/LINK1/LINK2/LINK3/LINK4/LINK5/LINK6/TETE_EXTRUSION/FORCE": "pdf/gemini/TETE_EXTRUSION_Intel_RealSense_Tracking_Camera_Datasheet_Rev004_release.pdf"
+      }
+    }
+  }
+}

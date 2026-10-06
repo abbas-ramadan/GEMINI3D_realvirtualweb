@@ -1,0 +1,1035 @@
+{
+  "file": "public/models/GEMINI.glb",
+  "stats": {
+    "nodes": 182,
+    "meshes": 106,
+    "skinnedMeshes": 0,
+    "bones": 0,
+    "cameras": 0,
+    "lights": 0,
+    "withRvExtras": 93,
+    "rvKeys": {
+      "layer": 93,
+      "tag": 93,
+      "activeSelf": 93,
+      "colliders": 36,
+      "Sensor": 8,
+      "PLCOutputFloat": 35,
+      "Drive": 8,
+      "rigidbody": 6,
+      "KebaInterface": 1,
+      "MultiplayerWEB": 1,
+      "renderer": 3
+    },
+    "driveNamingConvention": 0,
+    "sensorNamingConvention": 0,
+    "transportNamingConvention": 0,
+    "robotLikeNames": 8,
+    "extruderLikeNames": 3
+  },
+  "bbox": {
+    "min": {
+      "x": -0.48588132858276367,
+      "y": -0.005932807922363281,
+      "z": -0.43500638008117676
+    },
+    "max": {
+      "x": 4.3941168785095215,
+      "y": 4.074067115783691,
+      "z": 5.060993671417236
+    },
+    "size": {
+      "x": 4.879998207092285,
+      "y": 4.079999923706055,
+      "z": 5.496000051498413
+    }
+  },
+  "samples": {
+    "driveConvention": [],
+    "sensorConvention": [],
+    "transportConvention": [],
+    "robotLike": [
+      "Controleur_ABB",
+      "Controleur_ABB_1",
+      "Controleur_ABB_2",
+      "ROBOT_ABB",
+      "BASE_ROBOT",
+      "BASE_ROBOT_1",
+      "BASE_ROBOT_2",
+      "OVERRIDE_ROBOT"
+    ],
+    "extruderLike": [
+      "TEMP_NOZZLE_1",
+      "TEMP_NOZZLE_2",
+      "VITESSE_EXTRUDEUR"
+    ],
+    "rvNodes": [
+      {
+        "name": "GEMINI3D",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "ELECTRIQUE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "BOITIER",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "BOITIER_CABLES",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "MULTIPRISE_9_Prises",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PORTE_CABLES",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "POWER_STRIP",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PRISE_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PRISE_RJ001",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PRISE_RJ45",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "Rampe_Protection_Cable_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "Rampe_Protection_Cable_2",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "SWITCH",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "EQUIPEMENTS",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "ARMOIRE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "Controleur_ABB",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PLANNED_TIME_SEC",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "PLANNED_TIME_USEC",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "TIME_SEC",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "TIME_USEC",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "DRYER",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "RANGEMENT_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "REFROIDISSEUR",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "TABLEAU_OUTILS",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "HEATED_BED",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "TABLE_IMPRESSION_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "TABLE_IMPRESSION_2",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "TEMP_BOTTOM",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "TEMP_MARBRE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "TEMP_TOP",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "PORTE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "PORTE_1",
+        "keys": [
+          "Drive",
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "POIGNEE_PPORTE_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "PORTE_2",
+        "keys": [
+          "Drive",
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "OUVERTURE_PORTE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "PLCOutputFloat"
+        ]
+      },
+      {
+        "name": "POIGNEE_PORTE_2",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "SUPPORT_PORTE",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "colliders"
+        ]
+      },
+      {
+        "name": "POSTE_IHM",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf"
+        ]
+      },
+      {
+        "name": "ARRET_URGENCE_1",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      },
+      {
+        "name": "ARRET_URGENCE_2",
+        "keys": [
+          "layer",
+          "tag",
+          "activeSelf",
+          "Sensor",
+          "colliders"
+        ]
+      }
+    ],
+    "topNodes": [
+      "GEMINI3D",
+      "KebaInterface",
+      "MultiplayerWeb"
+    ],
+    "driveNodes": [
+      {
+        "name": "PORTE_1",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "TargetPosition",
+          "TargetSpeed"
+        ],
+        "drivePreview": {
+          "Direction": "RotationZ",
+          "TargetPosition": 0,
+          "TargetSpeed": 0
+        }
+      },
+      {
+        "name": "PORTE_2",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "TargetPosition",
+          "TargetSpeed"
+        ],
+        "drivePreview": {
+          "Direction": "LinearY",
+          "TargetPosition": 0,
+          "TargetSpeed": 0
+        }
+      },
+      {
+        "name": "LINK1",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationZ",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      },
+      {
+        "name": "LINK2",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationY",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      },
+      {
+        "name": "LINK3",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationY",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      },
+      {
+        "name": "LINK4",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationX",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      },
+      {
+        "name": "LINK5",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationY",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      },
+      {
+        "name": "LINK6",
+        "driveKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "Direction",
+          "ReverseDirection",
+          "Offset",
+          "StartPosition",
+          "SpeedOverride",
+          "SpeedScaleTransportSurface",
+          "MoveThisRigidBody",
+          "UseLimits",
+          "LowerLimit",
+          "UpperLimit",
+          "JumpToLowerLimitOnUpperLimit",
+          "UseAcceleration",
+          "SmoothAcceleration",
+          "Acceleration",
+          "Jerk",
+          "smoothMotion",
+          "JogForward",
+          "JogBackward",
+          "TargetPosition",
+          "TargetSpeed",
+          "TargetStartMove",
+          "ResetDrive",
+          "_StopDrive",
+          "CurrentSpeed",
+          "CurrentPosition",
+          "PositionOverwriteValue",
+          "IsPosition",
+          "IsSpeed",
+          "IsStopped",
+          "IsRunning",
+          "IsAtTargetSpeed",
+          "IsAtTarget",
+          "IsAtLowerLimit",
+          "IsSubDrive",
+          "IsAtUpperLimit",
+          "Name",
+          "Active"
+        ],
+        "drivePreview": {
+          "Name": "Axe_1_Base",
+          "Direction": "RotationX",
+          "CurrentPosition": 0,
+          "TargetPosition": 0,
+          "TargetSpeed": 175,
+          "JogForward": false,
+          "JogBackward": false,
+          "IsRunning": false
+        }
+      }
+    ],
+    "sensorNodes": [
+      {
+        "name": "SWITCH",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "Controleur_ABB",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "DRYER",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "REFROIDISSEUR",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "POIGNEE_PPORTE_1",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "POIGNEE_PORTE_2",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "ARRET_URGENCE_1",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      },
+      {
+        "name": "ARRET_URGENCE_2",
+        "sensorKeys": [
+          "_fullTypeName",
+          "_version",
+          "_enabled",
+          "value"
+        ]
+      }
+    ],
+    "plcInputFloatNodes": [],
+    "plcOutputFloatNodes": [
+      {
+        "name": "PLANNED_TIME_SEC",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_TIME_USEC",
+        "hasStatus": true
+      },
+      {
+        "name": "TIME_SEC",
+        "hasStatus": true
+      },
+      {
+        "name": "TIME_USEC",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_BOTTOM",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_MARBRE",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_TOP",
+        "hasStatus": true
+      },
+      {
+        "name": "OUVERTURE_PORTE",
+        "hasStatus": true
+      },
+      {
+        "name": "J1",
+        "hasStatus": true
+      },
+      {
+        "name": "J2",
+        "hasStatus": true
+      },
+      {
+        "name": "J3",
+        "hasStatus": true
+      },
+      {
+        "name": "J4",
+        "hasStatus": true
+      },
+      {
+        "name": "J5",
+        "hasStatus": true
+      },
+      {
+        "name": "J6",
+        "hasStatus": true
+      },
+      {
+        "name": "FORCE",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_RX",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_RY",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_RZ",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_X",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_Y",
+        "hasStatus": true
+      },
+      {
+        "name": "PLANNED_Z",
+        "hasStatus": true
+      },
+      {
+        "name": "PRESSION",
+        "hasStatus": true
+      },
+      {
+        "name": "Rx",
+        "hasStatus": true
+      },
+      {
+        "name": "Ry",
+        "hasStatus": true
+      },
+      {
+        "name": "Rz",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_NOZZLE_1",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_NOZZLE_2",
+        "hasStatus": true
+      },
+      {
+        "name": "VITESSE_EXTRUDEUR",
+        "hasStatus": true
+      },
+      {
+        "name": "VITESSE_TCP",
+        "hasStatus": true
+      },
+      {
+        "name": "x",
+        "hasStatus": true
+      },
+      {
+        "name": "y",
+        "hasStatus": true
+      },
+      {
+        "name": "z",
+        "hasStatus": true
+      },
+      {
+        "name": "OVERRIDE_ROBOT",
+        "hasStatus": true
+      },
+      {
+        "name": "HUMIDITY_CELLULE",
+        "hasStatus": true
+      },
+      {
+        "name": "TEMP_CELLULE",
+        "hasStatus": true
+      }
+    ]
+  }
+}
