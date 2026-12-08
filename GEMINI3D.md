@@ -117,18 +117,3 @@ Commandes de vérification :
 npm test
 npx tsc --noEmit
 ```
-
-## 5. Résultats des vérifications effectuées
-
-- **Build (`npm run build`) : réussi.** Le catalogue local a été généré avec 12 entrées. Vite a signalé des avertissements de découpage des modules et de bundles JavaScript supérieurs à 500 kB, sans empêcher la génération.
-- **Tests (`npm test`) : partiellement réussis.** 299 fichiers réussis et 18 en échec ; 3 467 tests réussis, 23 en échec, 1 ignoré et 2 « todo ». Les 21 tests GLB n’ont pas trouvé `public/models/tests.glb`. Quinze suites n’ont pas pu charger leurs modules de test depuis le serveur navigateur Vitest. Les deux autres échecs MQTT sont liés à l’attente de l’ancien retrait du préfixe `out/`.
-- **TypeScript (`npx tsc --noEmit`) : non validé.** La configuration demande `ignoreDeprecations: "6.0"`, valeur rejetée (`TS5103`) par la version installée TypeScript 5.9.3.
-
-## 6. Changements de travail recensés
-
-Les changements observés dans le dépôt incluent :
-
-- dans `src/interfaces/mqtt-interface.ts`, l’ajout de la signature de l’événement `connect` et le comportement actuel concernant le préfixe `out/`, décrit plus haut ;
-- la suppression de prototypes/essais sous `GEMINI/testing/` (`gcodeVF1.ts`, `test.ts`, `teste.ts`, `testtttttt.ts` et les deux fichiers sous `trajectory/`).
-
-Ces suppressions concernent les anciens fichiers d’essai ; les fonctionnalités décrites dans ce compte rendu sont portées par les plugins et composants de `src/`.
