@@ -140,7 +140,7 @@ realvirtual WEB is the open standard for browser-based 3D HMI in manufacturing. 
 
 > The "Powered by realvirtual WEB" watermark and the realvirtual logo must remain visible and unmodified in all AGPL deployments. Removing or modifying branding requires a commercial license.
 
-> **Keeping a project private?** To self-host with proprietary models, private configuration, or closed plugins — or to remove branding — use a [commercial license](https://realvirtual.io/en/company/license). See the [README license section](README.md#license) for the canonical terms.
+> **Keeping a project private?** To self-host with proprietary models, private configuration, or closed plugins — or to remove branding — use a [commercial license](https://realvirtual.io/en/company/license). See the [full realvirtual WEB README license section](README-realvirtualweb.md#license) for the canonical terms.
 
 ### 7a. Use the built-in tool with your own Bunny account
 
@@ -268,6 +268,7 @@ server {
 
 ## See Also
 
-- [README](README.md) — quick start, overview, and [license terms](README.md#license)
+- [Project overview](README.md) — GEMINI3D introduction and links to the project guides
+- [Full realvirtual WEB README](README-realvirtualweb.md) — complete overview, quick start, and [license terms](README-realvirtualweb.md#license)
 - [Debugging Guide](doc-web-debugging.md) — debugging tools and workflow
 - [Architecture](doc-webviewer.md) — full architecture and configuration
